@@ -1,40 +1,43 @@
 #!/usr/bin/env sh
 set -e
-DIR=~/Downloads
-MIRROR=https://github.com/GoogleContainerTools/kpt/releases/download
+DIR=$(mktemp -d)
+trap 'rm -rf "$DIR"' EXIT
+MIRROR=https://github.com/kptdev/kpt/releases/download
 
-# https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.9/checksums.txt
-# https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.9/kpt_linux_amd64-1.0.0-beta.9.tar.gz
+# https://github.com/kptdev/kpt/releases/download/v1.0.1/checksums.txt
+# https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_amd64-1.0.1.tar.gz
 
 dl() {
-    local ver=$1
-    local lchecksums=$2
-    local os=$3
-    local arch=$4
-    local archive_type=${5:-tar.gz}
-    local platform="${os}_${arch}"
-    local file="kpt_${platform}-${ver}.${archive_type}"
-    local url=$MIRROR/v$ver/$file
-    printf "    # %s\n" $url
-    printf "    %s: sha256:%s\n" $platform $(grep $file $lchecksums | awk '{print $1}')
+    ver=$1
+    lchecksums=$2
+    os=$3
+    arch=$4
+    archive_type=${5:-tar.gz}
+    platform="${os}_${arch}"
+    file="kpt_${platform}-${ver}.${archive_type}"
+    url="${MIRROR}/v${ver}/${file}"
+    sum=$(awk -v f="$file" '$2 == f || $2 == "*" f {print $1}' "$lchecksums")
+    if ! printf '%s' "$sum" | grep -Eq '^[0-9a-f]{64}$'; then
+        echo "no valid sha256 for ${file} in ${MIRROR}/v${ver}/checksums.txt" >&2
+        exit 1
+    fi
+    printf "    # %s\n" "$url"
+    printf "    %s: sha256:%s\n" "$platform" "$sum"
 }
 
 dl_ver() {
-    local ver=$1
-    local checksums="kpt_${ver}_checksums.txt"
-    local url=$MIRROR/v$ver/checksums.txt
-    local lchecksums=$DIR/$checksums
-    if [ ! -e $lchecksums ];
-    then
-        curl -sSLf -o $lchecksums $url
-    fi
+    ver=$1
+    url="${MIRROR}/v${ver}/checksums.txt"
+    lchecksums="${DIR}/kpt_${ver}_checksums.txt"
+    curl -fsSL --proto '=https' --tlsv1.2 -o "$lchecksums" "$url"
 
-    printf "  # %s\n" $url
-    printf "  '%s':\n" $ver
-
-    dl $ver $lchecksums linux amd64
-    dl $ver $lchecksums linux arm64
-    dl $ver $lchecksums darwin amd64
+    printf "  # %s\n" "$url"
+    printf "  '%s':\n" "$ver"
+    dl "$ver" "$lchecksums" linux amd64
+    dl "$ver" "$lchecksums" linux arm64
+    dl "$ver" "$lchecksums" darwin amd64
 }
 
-dl_ver ${1:-1.0.0-beta.54}
+for v in "${@:-1.0.1}"; do
+    dl_ver "$v"
+done
