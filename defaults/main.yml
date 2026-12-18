@@ -1,6 +1,6 @@
 ---
 # defaults file for kpt
-kpt_ver: '1.0.1'
+kpt_ver: '1.1.1'
 kpt_mirror: https://github.com/kptdev/kpt/releases/download
 kpt_arch_map:
   aarch64: arm64
@@ -136,3 +136,11 @@ kpt_checksums:
     linux_arm64: sha256:fefa41439d013ced2145ac9faf7b8b94c3e512d160cf0cb34e7b48008f522a88
     # https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_darwin_amd64-1.0.1.tar.gz
     darwin_amd64: sha256:e045651d175c0912aea05b98dab51f64a322cfcf41538333c47f652cd19bdba7
+  # https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/checksums.txt
+  '1.1.1':
+    # https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_amd64-1.1.1.tar.gz
+    linux_amd64: sha256:f84f0248a8fd190d85e1a7b00faf1837cf7cebfad89e24a3f325832cc61e5fb3
+    # https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_arm64-1.1.1.tar.gz
+    linux_arm64: sha256:d2b08f37a73877467ba87e71cfd2be472826c5a64ea561c30e4ca2e93fd50d7e
+    # https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_darwin_amd64-1.1.1.tar.gz
+    darwin_amd64: sha256:be07ac4c99be347b17167cd50ed753ab764a357a2c56c62e693ce9c1daada014
