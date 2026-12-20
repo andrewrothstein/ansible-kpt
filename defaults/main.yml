@@ -16,6 +16,8 @@ kpt_checksums:
     linux_arm64: sha256:827273c2aeb9cacc61ee38ad0c4fbab6e216aa7ba313e32251133098213ac465
     # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.9/kpt_darwin_amd64-1.0.0-beta.9.tar.gz
     darwin_amd64: sha256:262e11037af6791ff7a36b5a13c72b1b0eb0815c04e02a5de14e35376bb924eb
+    # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.9/kpt_darwin_arm64-1.0.0-beta.9.tar.gz
+    darwin_arm64: sha256:4055e1f180fb00f4ff1c40e7a62314c22347e6e5a89ed3c22499112086cc9d00
   # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.17/checksums.txt
   '1.0.0-beta.17':
     # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.17/kpt_linux_amd64-1.0.0-beta.17.tar.gz
@@ -24,6 +26,8 @@ kpt_checksums:
     linux_arm64: sha256:658830e693be53ceeb63909163be9b37ab6202b790e511c19d2a1c8f73f50ce8
     # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.17/kpt_darwin_amd64-1.0.0-beta.17.tar.gz
     darwin_amd64: sha256:c7bbc6086739000bb5febafc78c25bd05dc97e11853131c235b4d3e6300d07e5
+    # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.17/kpt_darwin_arm64-1.0.0-beta.17.tar.gz
+    darwin_arm64: sha256:99cb8c085b950395fe96ea9d446482a0427c6373fbcc06bc0e8260b08cc5fa10
   # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.24/checksums.txt
   '1.0.0-beta.24':
     # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.24/kpt_linux_amd64-1.0.0-beta.24.tar.gz
@@ -32,6 +36,8 @@ kpt_checksums:
     linux_arm64: sha256:60a4fe9b6366a23bcf227a3cf50c94df4c092dbb66779d360b295ed79ec7a5de
     # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.24/kpt_darwin_amd64-1.0.0-beta.24.tar.gz
     darwin_amd64: sha256:45edc6519fa052fcdd711435fc51918f58e8d38808334fa63394437a8b923079
+    # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.24/kpt_darwin_arm64-1.0.0-beta.24.tar.gz
+    darwin_arm64: sha256:40253f7db757f7cbffeb4bec262febe395774c7143ee9ae782c8b7a87978dbdb
   # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.35/checksums.txt
   '1.0.0-beta.35':
     # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.35/kpt_linux_amd64-1.0.0-beta.35.tar.gz
@@ -40,6 +46,8 @@ kpt_checksums:
     linux_arm64: sha256:1b0b0b895f49ae405fc38f2fd0dd94fcb24bbc1e0b860c74917d4fea16d233e8
     # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.35/kpt_darwin_amd64-1.0.0-beta.35.tar.gz
     darwin_amd64: sha256:78f01274f2bdd43021442f1e21ceefdee314a5e2db49d749c6314a38cec1035d
+    # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.35/kpt_darwin_arm64-1.0.0-beta.35.tar.gz
+    darwin_arm64: sha256:28c5d7d093a3310f0f8dc505475fa22c0f410fe2e0278127204ebac0bcf5c7fe
   # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.54/checksums.txt
   '1.0.0-beta.54':
     # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.54/kpt_linux_amd64-1.0.0-beta.54.tar.gz
@@ -48,6 +56,8 @@ kpt_checksums:
     linux_arm64: sha256:9f4d6d7ec1a3761bff164e09e6d789834a79555e47307645adbd5319d6130a9b
     # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.54/kpt_darwin_amd64-1.0.0-beta.54.tar.gz
     darwin_amd64: sha256:0fd416328bdb2ee66ed8d0005f9a4f5b16ba599a5462e5ed217464d8d8a21f44
+    # https://github.com/GoogleContainerTools/kpt/releases/download/v1.0.0-beta.54/kpt_darwin_arm64-1.0.0-beta.54.tar.gz
+    darwin_arm64: sha256:2ff64475f7c5461d84cf0da8a662350d510fca5e315bdaea43d2ac0f1f672a33
   # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.55/checksums.txt
   '1.0.0-beta.55':
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.55/kpt_linux_amd64-1.0.0-beta.55.tar.gz
@@ -56,6 +66,8 @@ kpt_checksums:
     linux_arm64: sha256:b9a6a847f3a0b4a37fdaa6c4635cb27fd01bee4b7232eefd00e85448a0fa4c9d
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.55/kpt_darwin_amd64-1.0.0-beta.55.tar.gz
     darwin_amd64: sha256:9d60c67f9a2988b7d8e524f38914ec124915a28ecda11361b257c99f06b02659
+    # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.55/kpt_darwin_arm64-1.0.0-beta.55.tar.gz
+    darwin_arm64: sha256:af15c948efba2993ffa7baa8267e9a32c3b08ad855f4f27c3c2af008b0fbfb74
   # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.56/checksums.txt
   '1.0.0-beta.56':
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.56/kpt_linux_amd64-1.0.0-beta.56.tar.gz
@@ -64,6 +76,8 @@ kpt_checksums:
     linux_arm64: sha256:1e85661f2d3ef1b455987d4201af454340df3b261513e2bf04292d0d972e2ec3
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.56/kpt_darwin_amd64-1.0.0-beta.56.tar.gz
     darwin_amd64: sha256:01231a3afdee905069a769551687379cf0afa90063012f53daac8432d61dfda9
+    # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.56/kpt_darwin_arm64-1.0.0-beta.56.tar.gz
+    darwin_arm64: sha256:c6124f59fabd602bc01b40c7876ad6d67cbd807195ad1510eb9c27adc44b92f3
   # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.57/checksums.txt
   '1.0.0-beta.57':
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.57/kpt_linux_amd64-1.0.0-beta.57.tar.gz
@@ -72,6 +86,8 @@ kpt_checksums:
     linux_arm64: sha256:3ea0ea9785895092c62fb42886a45bfa602fcfe4e5984f31952b690f231a5bcf
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.57/kpt_darwin_amd64-1.0.0-beta.57.tar.gz
     darwin_amd64: sha256:003bd8afb5927c2c0368d85be0e6e85398f1eb3f7ef9f23270f67eb079aff7b8
+    # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.57/kpt_darwin_arm64-1.0.0-beta.57.tar.gz
+    darwin_arm64: sha256:b9b6ab6b224358f09abe727165bef91341b23622b94d33fbde0dde1e57f91abd
   # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.58/checksums.txt
   '1.0.0-beta.58':
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.58/kpt_linux_amd64-1.0.0-beta.58.tar.gz
@@ -80,6 +96,8 @@ kpt_checksums:
     linux_arm64: sha256:ee1fa205f069aa705821c1b631cb137bcdeb688abba9d7d2596426917d14964f
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.58/kpt_darwin_amd64-1.0.0-beta.58.tar.gz
     darwin_amd64: sha256:63f180bf27f5f3627886a5543c1196692f3da48597ef277e805d8b50b1baba78
+    # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.58/kpt_darwin_arm64-1.0.0-beta.58.tar.gz
+    darwin_arm64: sha256:1dee3b0e09392c43e09a7809b0945dbc344d481b03424c1f550a645e581c73c9
   # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.60/checksums.txt
   '1.0.0-beta.60':
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.60/kpt_linux_amd64-1.0.0-beta.60.tar.gz
@@ -88,6 +106,8 @@ kpt_checksums:
     linux_arm64: sha256:8906752d2f7af93db3c6c9bb49d83b5884f83ef4e7d4bde44c824f8873673c46
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.60/kpt_darwin_amd64-1.0.0-beta.60.tar.gz
     darwin_amd64: sha256:08695f731551c6a62ad3fc670b129582140dabe41c9c8fb94ddcd63f7bc6d41e
+    # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.60/kpt_darwin_arm64-1.0.0-beta.60.tar.gz
+    darwin_arm64: sha256:214b25cbe43353df7cb76c98e03c8e2ecd61f3f5830285dc5b1d70e2e1cfdc94
   # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.61/checksums.txt
   '1.0.0-beta.61':
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.61/kpt_linux_amd64-1.0.0-beta.61.tar.gz
@@ -96,6 +116,8 @@ kpt_checksums:
     linux_arm64: sha256:8b40603efdd73dc9259ac8ecac7d57035a7901fc4232f1e03f0547a7df88d473
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.61/kpt_darwin_amd64-1.0.0-beta.61.tar.gz
     darwin_amd64: sha256:96cf5f49c12dfa808cd5c2372debc7f9799de200a5b5eaef3844afc173a8bce5
+    # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.61/kpt_darwin_arm64-1.0.0-beta.61.tar.gz
+    darwin_arm64: sha256:82fd5db17d584148a11f9b0fc9282ccd6e72dc74a34fe4c87f1135d3c8c7217f
   # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.62/checksums.txt
   '1.0.0-beta.62':
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.62/kpt_linux_amd64-1.0.0-beta.62.tar.gz
@@ -104,6 +126,8 @@ kpt_checksums:
     linux_arm64: sha256:06d25dd5f1f364e53205bb6fda4e6be29127d52f1976780bc67fe70b6a9c27bc
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.62/kpt_darwin_amd64-1.0.0-beta.62.tar.gz
     darwin_amd64: sha256:18a2978c0eb20ec57b2d8a09d091fd21fe35b4a0dd7ed749765f2638b7e5db81
+    # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.62/kpt_darwin_arm64-1.0.0-beta.62.tar.gz
+    darwin_arm64: sha256:2f4af4f679958f9e83a61529a823be412e63fbaded1c3a7e115be5e6fd0f614f
   # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.64/checksums.txt
   '1.0.0-beta.64':
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.64/kpt_linux_amd64-1.0.0-beta.64.tar.gz
@@ -112,6 +136,8 @@ kpt_checksums:
     linux_arm64: sha256:fd9f45a90e308c1d468ecbf82c53d25673a276fc02741f9ab87c4d9a73d461d3
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.64/kpt_darwin_amd64-1.0.0-beta.64.tar.gz
     darwin_amd64: sha256:0f1db7d8baf09955e9c1c8f29b5de66270e87696bcb03ebe0c5251d401dc892d
+    # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.64/kpt_darwin_arm64-1.0.0-beta.64.tar.gz
+    darwin_arm64: sha256:fe8842b580ff029dcf99e1937a1601b1352e31b0b012f0aaa69dab4543f07a3a
   # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.65/checksums.txt
   '1.0.0-beta.65':
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.65/kpt_linux_amd64-1.0.0-beta.65.tar.gz
@@ -120,6 +146,8 @@ kpt_checksums:
     linux_arm64: sha256:c74a22d28ed377ee79c3b9e7b85a821007b198dd89ad3dc89fb52b34eae6e097
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.65/kpt_darwin_amd64-1.0.0-beta.65.tar.gz
     darwin_amd64: sha256:49101d5276970205398729962162cbffc2328e77cfbd8b3ed5ce738fb7fbe174
+    # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.65/kpt_darwin_arm64-1.0.0-beta.65.tar.gz
+    darwin_arm64: sha256:bc4eca6ecbcb3dcce21b170261c9306135eef6ab97e9be45b908489aaeab5e12
   # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.67/checksums.txt
   '1.0.0-beta.67':
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.67/kpt_linux_amd64-1.0.0-beta.67.tar.gz
@@ -128,6 +156,8 @@ kpt_checksums:
     linux_arm64: sha256:fd7cbf02bfff256037d38e98b9a20414c9ec2355e71b6544a3f4bb7ec26f7cf7
     # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.67/kpt_darwin_amd64-1.0.0-beta.67.tar.gz
     darwin_amd64: sha256:88235a72564d100816048686767d3787fa86ffb86f564d331487cf7fe72f5e5c
+    # https://github.com/kptdev/kpt/releases/download/v1.0.0-beta.67/kpt_darwin_arm64-1.0.0-beta.67.tar.gz
+    darwin_arm64: sha256:9b7c26e8bf54879344337ea886e5ad3c867c564a7065bfa41b40cc0eb2ece77e
   # https://github.com/kptdev/kpt/releases/download/v1.0.1/checksums.txt
   '1.0.1':
     # https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_amd64-1.0.1.tar.gz
@@ -136,6 +166,8 @@ kpt_checksums:
     linux_arm64: sha256:fefa41439d013ced2145ac9faf7b8b94c3e512d160cf0cb34e7b48008f522a88
     # https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_darwin_amd64-1.0.1.tar.gz
     darwin_amd64: sha256:e045651d175c0912aea05b98dab51f64a322cfcf41538333c47f652cd19bdba7
+    # https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_darwin_arm64-1.0.1.tar.gz
+    darwin_arm64: sha256:d86a6648e318d16f5c87e40cc37292edee07de41c32058f110f1a1b969e5ddf9
   # https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/checksums.txt
   '1.1.1':
     # https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_amd64-1.1.1.tar.gz
@@ -144,3 +176,5 @@ kpt_checksums:
     linux_arm64: sha256:d2b08f37a73877467ba87e71cfd2be472826c5a64ea561c30e4ca2e93fd50d7e
     # https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_darwin_amd64-1.1.1.tar.gz
     darwin_amd64: sha256:be07ac4c99be347b17167cd50ed753ab764a357a2c56c62e693ce9c1daada014
+    # https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_darwin_arm64-1.1.1.tar.gz
+    darwin_arm64: sha256:dfdf30246ec9cd5c7dd2734163277434289e694c8825ada5d6cec2c159698b49
