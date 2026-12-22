@@ -45,6 +45,7 @@ dl_ver() {
     dl "$ver" "$lchecksums" linux amd64
     dl "$ver" "$lchecksums" linux arm64
     dl "$ver" "$lchecksums" darwin amd64
+    dl "$ver" "$lchecksums" darwin arm64
 }
 
 for v in "${@:-1.1.1}"; do
